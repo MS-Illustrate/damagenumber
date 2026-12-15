@@ -1,0 +1,465 @@
+{
+  "source": "Effect.wz/BasicEff.img",
+  "region": "BMS",
+  "atlases": {
+    "NoRed0": {
+      "0": {
+        "file": "NoRed0_0.png",
+        "origin": [
+          15,
+          32
+        ],
+        "size": [
+          31,
+          33
+        ]
+      },
+      "1": {
+        "file": "NoRed0_1.png",
+        "origin": [
+          11,
+          31
+        ],
+        "size": [
+          22,
+          32
+        ]
+      },
+      "2": {
+        "file": "NoRed0_2.png",
+        "origin": [
+          14,
+          32
+        ],
+        "size": [
+          29,
+          33
+        ]
+      },
+      "3": {
+        "file": "NoRed0_3.png",
+        "origin": [
+          14,
+          31
+        ],
+        "size": [
+          28,
+          32
+        ]
+      },
+      "4": {
+        "file": "NoRed0_4.png",
+        "origin": [
+          15,
+          32
+        ],
+        "size": [
+          31,
+          33
+        ]
+      },
+      "5": {
+        "file": "NoRed0_5.png",
+        "origin": [
+          14,
+          31
+        ],
+        "size": [
+          29,
+          32
+        ]
+      },
+      "6": {
+        "file": "NoRed0_6.png",
+        "origin": [
+          15,
+          32
+        ],
+        "size": [
+          31,
+          33
+        ]
+      },
+      "7": {
+        "file": "NoRed0_7.png",
+        "origin": [
+          14,
+          31
+        ],
+        "size": [
+          29,
+          32
+        ]
+      },
+      "8": {
+        "file": "NoRed0_8.png",
+        "origin": [
+          15,
+          32
+        ],
+        "size": [
+          31,
+          33
+        ]
+      },
+      "9": {
+        "file": "NoRed0_9.png",
+        "origin": [
+          15,
+          32
+        ],
+        "size": [
+          31,
+          33
+        ]
+      }
+    },
+    "NoRed1": {
+      "0": {
+        "file": "NoRed1_0.png",
+        "origin": [
+          18,
+          37
+        ],
+        "size": [
+          37,
+          38
+        ]
+      },
+      "1": {
+        "file": "NoRed1_1.png",
+        "origin": [
+          12,
+          36
+        ],
+        "size": [
+          25,
+          37
+        ]
+      },
+      "2": {
+        "file": "NoRed1_2.png",
+        "origin": [
+          17,
+          37
+        ],
+        "size": [
+          34,
+          38
+        ]
+      },
+      "3": {
+        "file": "NoRed1_3.png",
+        "origin": [
+          16,
+          37
+        ],
+        "size": [
+          33,
+          38
+        ]
+      },
+      "4": {
+        "file": "NoRed1_4.png",
+        "origin": [
+          18,
+          36
+        ],
+        "size": [
+          36,
+          37
+        ]
+      },
+      "5": {
+        "file": "NoRed1_5.png",
+        "origin": [
+          17,
+          37
+        ],
+        "size": [
+          34,
+          38
+        ]
+      },
+      "6": {
+        "file": "NoRed1_6.png",
+        "origin": [
+          18,
+          37
+        ],
+        "size": [
+          36,
+          38
+        ]
+      },
+      "7": {
+        "file": "NoRed1_7.png",
+        "origin": [
+          16,
+          37
+        ],
+        "size": [
+          33,
+          38
+        ]
+      },
+      "8": {
+        "file": "NoRed1_8.png",
+        "origin": [
+          18,
+          38
+        ],
+        "size": [
+          36,
+          39
+        ]
+      },
+      "9": {
+        "file": "NoRed1_9.png",
+        "origin": [
+          18,
+          37
+        ],
+        "size": [
+          36,
+          38
+        ]
+      }
+    },
+    "NoCri0": {
+      "0": {
+        "file": "NoCri0_0.png",
+        "origin": [
+          18,
+          37
+        ],
+        "size": [
+          37,
+          38
+        ]
+      },
+      "1": {
+        "file": "NoCri0_1.png",
+        "origin": [
+          12,
+          36
+        ],
+        "size": [
+          25,
+          38
+        ]
+      },
+      "2": {
+        "file": "NoCri0_2.png",
+        "origin": [
+          17,
+          37
+        ],
+        "size": [
+          34,
+          38
+        ]
+      },
+      "3": {
+        "file": "NoCri0_3.png",
+        "origin": [
+          16,
+          37
+        ],
+        "size": [
+          33,
+          38
+        ]
+      },
+      "4": {
+        "file": "NoCri0_4.png",
+        "origin": [
+          18,
+          36
+        ],
+        "size": [
+          37,
+          38
+        ]
+      },
+      "5": {
+        "file": "NoCri0_5.png",
+        "origin": [
+          17,
+          37
+        ],
+        "size": [
+          33,
+          38
+        ]
+      },
+      "6": {
+        "file": "NoCri0_6.png",
+        "origin": [
+          18,
+          37
+        ],
+        "size": [
+          37,
+          38
+        ]
+      },
+      "7": {
+        "file": "NoCri0_7.png",
+        "origin": [
+          16,
+          37
+        ],
+        "size": [
+          33,
+          38
+        ]
+      },
+      "8": {
+        "file": "NoCri0_8.png",
+        "origin": [
+          18,
+          38
+        ],
+        "size": [
+          34,
+          39
+        ]
+      },
+      "9": {
+        "file": "NoCri0_9.png",
+        "origin": [
+          18,
+          37
+        ],
+        "size": [
+          36,
+          38
+        ]
+      }
+    },
+    "NoCri1": {
+      "0": {
+        "file": "NoCri1_0.png",
+        "origin": [
+          21,
+          45
+        ],
+        "size": [
+          43,
+          48
+        ]
+      },
+      "1": {
+        "file": "NoCri1_1.png",
+        "origin": [
+          14,
+          43
+        ],
+        "size": [
+          29,
+          44
+        ]
+      },
+      "2": {
+        "file": "NoCri1_2.png",
+        "origin": [
+          20,
+          44
+        ],
+        "size": [
+          40,
+          45
+        ]
+      },
+      "3": {
+        "file": "NoCri1_3.png",
+        "origin": [
+          20,
+          45
+        ],
+        "size": [
+          40,
+          46
+        ]
+      },
+      "4": {
+        "file": "NoCri1_4.png",
+        "origin": [
+          21,
+          44
+        ],
+        "size": [
+          43,
+          45
+        ]
+      },
+      "5": {
+        "file": "NoCri1_5.png",
+        "origin": [
+          19,
+          45
+        ],
+        "size": [
+          39,
+          46
+        ]
+      },
+      "6": {
+        "file": "NoCri1_6.png",
+        "origin": [
+          21,
+          44
+        ],
+        "size": [
+          43,
+          45
+        ]
+      },
+      "7": {
+        "file": "NoCri1_7.png",
+        "origin": [
+          20,
+          44
+        ],
+        "size": [
+          40,
+          45
+        ]
+      },
+      "8": {
+        "file": "NoCri1_8.png",
+        "origin": [
+          20,
+          45
+        ],
+        "size": [
+          41,
+          46
+        ]
+      },
+      "9": {
+        "file": "NoCri1_9.png",
+        "origin": [
+          21,
+          45
+        ],
+        "size": [
+          42,
+          46
+        ]
+      },
+      "effect": {
+        "file": "NoCri1_effect.png",
+        "origin": [
+          41,
+          70
+        ],
+        "size": [
+          62,
+          57
+        ]
+      }
+    }
+  }
+}
