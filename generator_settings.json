@@ -1,0 +1,11 @@
+{
+  "damage": "123456",
+  "damage_max": "",
+  "critical_rate": 50,
+  "crit_damage_percent": "100",
+  "damage_count": "6",
+  "hit_delays": "50",
+  "custom1_pair_separation_px": 26,
+  "custom1_normal_step_px": 23,
+  "custom1_critical_step_px": 30
+}
