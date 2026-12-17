@@ -1,0 +1,688 @@
+{
+  "fallbacks": {
+    "217": {
+      "name": "Star Planet Unit Damage Skin",
+      "fallbackEtcds": "18",
+      "fallbackName": "Star Planet Damage Skin"
+    },
+    "259": {
+      "name": "Nine-Tailed Fox Unit Damage Skin",
+      "fallbackEtcds": "49",
+      "fallbackName": "Nine-Tailed Fox Damage Skin"
+    },
+    "231": {
+      "name": "Adventure Damage Skin",
+      "fallbackEtcds": "227",
+      "fallbackName": "Adventure Damage Skin"
+    },
+    "355": {
+      "name": "Invisible Damage Skin (Unit)",
+      "fallbackEtcds": "115",
+      "fallbackName": "Invisible Damage Skin"
+    },
+    "261": {
+      "name": "Happy New Year Damage Skin (Unit)",
+      "fallbackEtcds": "260",
+      "fallbackName": "Happy New Year Damage Skin"
+    },
+    "279": {
+      "name": "Forest of Tenacity Damage Skin (Unit)",
+      "fallbackEtcds": "92",
+      "fallbackName": "Forest of Tenacity Damage Skin"
+    },
+    "301": {
+      "name": "Party Quest Damage Skin (Unit)",
+      "fallbackEtcds": "175",
+      "fallbackName": "Party Quest Damage Skin"
+    },
+    "311": {
+      "name": "Origami Damage Skin (Unit)",
+      "fallbackEtcds": "230",
+      "fallbackName": "Origami Damage Skin"
+    },
+    "1581": {
+      "name": "Xuanshan Damage Skin (Unit)",
+      "fallbackEtcds": "1431",
+      "fallbackName": "Xuanshan Damage Skin"
+    },
+    "1588": {
+      "name": "8-Bit Damage Skin (Unit)",
+      "fallbackEtcds": "1354",
+      "fallbackName": "8-Bit Damage Skin"
+    },
+    "1621": {
+      "name": "Beware of Shark Damage Skin (Unit)",
+      "fallbackEtcds": "1512",
+      "fallbackName": "Beware of Shark Damage Skin"
+    },
+    "1622": {
+      "name": "Angelic Alphabet Damage Skin (Unit)",
+      "fallbackEtcds": "1478",
+      "fallbackName": "Angelic Alphabet Damage Skin"
+    },
+    "1623": {
+      "name": "Sea Fishing Damage Skin (Unit)",
+      "fallbackEtcds": "1510",
+      "fallbackName": "Sea Fishing Damage Skin"
+    },
+    "222": {
+      "name": "Hangul Day Traditional Damage Skin (KR)",
+      "fallbackEtcds": "139",
+      "fallbackName": "Hangul Day Traditional Damage Skin"
+    },
+    "258": {
+      "name": "Glory Guard Damage Skin",
+      "fallbackEtcds": "257",
+      "fallbackName": "Glory Guard Damage Skin"
+    },
+    "211": {
+      "name": "Foggy Damage Skin",
+      "fallbackEtcds": "210",
+      "fallbackName": "Foggy Damage Skin"
+    }
+  },
+  "atlasFallbacks": {
+    "208": {
+      "NoRed1": "NoRed0"
+    },
+    "1547": {
+      "NoRed1": "NoRed0"
+    },
+    "240": {
+      "NoCri0": "NoCri1"
+    },
+    "245": {
+      "NoCri0": "NoCri1",
+      "NoRed0": "NoRed1"
+    },
+    "248": {
+      "NoCri0": "NoCri1"
+    },
+    "255": {
+      "NoRed1": "NoRed0",
+      "NoCri1": "NoCri0"
+    },
+    "257": {
+      "NoCri0": "NoCri1"
+    },
+    "271": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "275": {
+      "NoRed1": "NoRed0",
+      "NoCri1": "NoCri0"
+    },
+    "278": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "284": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "285": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "287": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "288": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoCri0",
+      "NoRed0": "NoCri0"
+    },
+    "289": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "40": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "186": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "194": {
+      "NoCri0": "NoCri1",
+      "NoRed0": "NoCri1",
+      "NoRed1": "NoCri1"
+    },
+    "195": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "196": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "202": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "207": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "290": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "291": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "292": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "295": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "297": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "305": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "342": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "353": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "381": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "1017": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "1119": {
+      "NoRed1": "NoRed0"
+    },
+    "1569": {
+      "NoRed0": "NoRed1"
+    },
+    "1585": {
+      "NoRed0": "NoRed1"
+    }
+  },
+  "noCustomAtlasFallbacks": {
+    "1547": {
+      "NoRed1": "NoRed0",
+      "NoCri1": "NoRed0",
+      "NoCri0": "NoRed0"
+    },
+    "231": {
+      "NoCri1": "NoCri0",
+      "NoRed1": "NoRed0"
+    },
+    "186": {
+      "NoRed1": "NoRed0",
+      "NoCri0": "NoRed0",
+      "NoCri1": "NoRed0"
+    }
+  },
+  "atlasFallbackGroups": [
+    {
+      "skins": [
+        "246",
+        "286",
+        "294",
+        "301"
+      ],
+      "rules": {
+        "NoRed1": "NoRed0",
+        "NoCri1": "NoCri0"
+      }
+    }
+  ],
+  "noCustomAtlasFallbackGroups": [
+    {
+      "skins": [
+        "1615",
+        "1637",
+        "1632"
+      ],
+      "rules": {
+        "NoCri0": "NoCri1",
+        "NoRed1": "NoRed0"
+      }
+    }
+  ],
+  "randomGlyphSkins": {
+    "226": {
+      "folder": "NoCustom",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imageCount": 60,
+      "fileDigits": 2,
+      "advancePx": {
+        "normal": 46,
+        "critical": 50
+      }
+    },
+    "248": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "2.png",
+          "3.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "2.png",
+          "3.png",
+          "9.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 58,
+        "critical": 74
+      }
+    },
+    "266": {
+      "folder": "",
+      "normalAtlases": [
+        "NoRed0",
+        "NoRed1"
+      ],
+      "criticalAtlases": [
+        "NoCri0",
+        "NoCri1"
+      ],
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png"
+        ],
+        "NoRed1": [
+          "0.png"
+        ],
+        "NoCri0": [
+          "0.png"
+        ],
+        "NoCri1": [
+          "0.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 34,
+        "critical": 51
+      }
+    },
+    "274": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png",
+          "3.png",
+          "4.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png",
+          "3.png",
+          "4.png",
+          "5.png",
+          "6.png",
+          "7.png",
+          "8.png",
+          "9.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 48,
+        "critical": 78
+      }
+    },
+    "1087": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 44,
+        "critical": 62
+      }
+    },
+    "1088": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 48,
+        "critical": 59
+      }
+    },
+    "1089": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 52,
+        "critical": 68
+      }
+    },
+    "1090": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 52,
+        "critical": 68
+      }
+    },
+    "1091": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 171,
+        "critical": 215
+      }
+    },
+    "1341": {
+      "folder": "",
+      "normalAtlases": [
+        "NoRed0",
+        "NoRed1"
+      ],
+      "criticalAtlases": [
+        "NoCri0",
+        "NoCri1"
+      ],
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png"
+        ],
+        "NoRed1": [
+          "0.png"
+        ],
+        "NoCri0": [
+          "0.png"
+        ],
+        "NoCri1": [
+          "0.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 52,
+        "critical": 65
+      }
+    },
+    "1508": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png",
+          "3.png",
+          "4.png",
+          "5.png",
+          "6.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png",
+          "3.png",
+          "4.png",
+          "5.png",
+          "6.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 66,
+        "critical": 66
+      }
+    },
+    "1539": {
+      "folder": "",
+      "normalAtlases": [
+        "NoRed0",
+        "NoRed1"
+      ],
+      "criticalAtlases": [
+        "NoCri0",
+        "NoCri1"
+      ],
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png"
+        ],
+        "NoRed1": [
+          "0.png"
+        ],
+        "NoCri0": [
+          "0.png"
+        ],
+        "NoCri1": [
+          "0.png"
+        ]
+      },
+      "advancePx": {
+        "normal": 71,
+        "critical": 80
+      }
+    },
+    "94": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      }
+    },
+    "96": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      }
+    },
+    "97": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      }
+    },
+    "98": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      }
+    },
+    "99": {
+      "folder": "",
+      "normalAtlas": "NoRed0",
+      "criticalAtlas": "NoCri0",
+      "imagesByAtlas": {
+        "NoRed0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ],
+        "NoCri0": [
+          "0.png",
+          "1.png",
+          "2.png"
+        ]
+      }
+    }
+  },
+  "criticalEffectFallbacks": {
+    "271": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "1087": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "1088": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "1089": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "1090": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "1091": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "1508": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "1539": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "94": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "96": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "97": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "98": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    },
+    "99": {
+      "atlas": "NoCri1",
+      "file": "effect3.png"
+    }
+  }
+}
