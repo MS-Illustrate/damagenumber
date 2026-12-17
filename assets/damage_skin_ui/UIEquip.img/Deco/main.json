@@ -1,0 +1,391 @@
+{
+  "type": "SubProperty",
+  "value": null,
+  "children": {
+    "backgrnd": {
+      "type": "Canvas",
+      "size": [
+        1,
+        1
+      ],
+      "format": 1,
+      "_outlink": "UI/_Canvas/UIEquip.img/Deco/main/backgrnd",
+      "link_resolved": true,
+      "children": {
+        "origin": {
+          "type": "Vector",
+          "value": [
+            0,
+            0
+          ]
+        },
+        "z": {
+          "type": "Int",
+          "value": 0
+        },
+        "_outlink": {
+          "type": "String",
+          "value": "UI/_Canvas/UIEquip.img/Deco/main/backgrnd"
+        }
+      }
+    },
+    "tab:detailTab": {
+      "type": "SubProperty",
+      "value": null,
+      "children": {
+        "selected": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/selected/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -12,
+                    -31
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 1
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/selected/0"
+                }
+              }
+            },
+            "1": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/selected/1",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -127,
+                    -31
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 0
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/selected/1"
+                }
+              }
+            },
+            "2": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/selected/2",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -243,
+                    -31
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 0
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/selected/2"
+                }
+              }
+            }
+          }
+        },
+        "normal": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/normal/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -12,
+                    -31
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 1
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/normal/0"
+                }
+              }
+            },
+            "1": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/normal/1",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -127,
+                    -31
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 0
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/normal/1"
+                }
+              }
+            },
+            "2": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/normal/2",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -243,
+                    -31
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 0
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/main/tab:detailTab/normal/2"
+                }
+              }
+            }
+          }
+        },
+        "lt": {
+          "type": "Vector",
+          "value": [
+            11,
+            25
+          ]
+        },
+        "rb": {
+          "type": "Vector",
+          "value": [
+            361,
+            53
+          ]
+        },
+        "id": {
+          "type": "Int",
+          "value": 3100
+        },
+        "tabSpace": {
+          "type": "Int",
+          "value": 2
+        }
+      }
+    },
+    "vector:windowLT": {
+      "type": "Vector",
+      "value": [
+        12,
+        38
+      ]
+    },
+    "vector:windowRB": {
+      "type": "Vector",
+      "value": [
+        366,
+        515
+      ]
+    },
+    "button:close": {
+      "type": "SubProperty",
+      "value": null,
+      "children": {
+        "normal": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/AutoGather.img/AutoGather_main/button:close/normal/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -343,
+                    -12
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 3
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/AutoGather.img/AutoGather_main/button:close/normal/0"
+                }
+              }
+            }
+          }
+        },
+        "mouseOver": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/AutoGather.img/AutoGather_main/button:close/mouseOver/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -343,
+                    -12
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 3
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/AutoGather.img/AutoGather_main/button:close/mouseOver/0"
+                }
+              }
+            }
+          }
+        },
+        "disabled": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/AutoGather.img/AutoGather_main/button:close/disabled/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -343,
+                    -12
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 3
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/AutoGather.img/AutoGather_main/button:close/disabled/0"
+                }
+              }
+            }
+          }
+        },
+        "pressed": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/AutoGather.img/AutoGather_main/button:close/pressed/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -343,
+                    -12
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 3
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/AutoGather.img/AutoGather_main/button:close/pressed/0"
+                }
+              }
+            }
+          }
+        },
+        "id": {
+          "type": "Int",
+          "value": 3100
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,817 @@
+{
+  "type": "SubProperty",
+  "value": null,
+  "children": {
+    "canvas:and": {
+      "type": "Canvas",
+      "size": [
+        1,
+        1
+      ],
+      "format": 1,
+      "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/canvas:and",
+      "link_resolved": true,
+      "children": {
+        "origin": {
+          "type": "Vector",
+          "value": [
+            0,
+            0
+          ]
+        },
+        "z": {
+          "type": "Int",
+          "value": 0
+        },
+        "_outlink": {
+          "type": "String",
+          "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/canvas:and"
+        }
+      }
+    },
+    "Activated": {
+      "type": "Canvas",
+      "size": [
+        1,
+        1
+      ],
+      "format": 1,
+      "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/Activated",
+      "link_resolved": true,
+      "children": {
+        "origin": {
+          "type": "Vector",
+          "value": [
+            0,
+            0
+          ]
+        },
+        "z": {
+          "type": "Int",
+          "value": 0
+        },
+        "_outlink": {
+          "type": "String",
+          "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/Activated"
+        }
+      }
+    },
+    "disabled": {
+      "type": "Canvas",
+      "size": [
+        1,
+        1
+      ],
+      "format": 1,
+      "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/disabled",
+      "link_resolved": true,
+      "children": {
+        "origin": {
+          "type": "Vector",
+          "value": [
+            0,
+            0
+          ]
+        },
+        "z": {
+          "type": "Int",
+          "value": 0
+        },
+        "_outlink": {
+          "type": "String",
+          "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/disabled"
+        }
+      }
+    },
+    "button:faq": {
+      "type": "SubProperty",
+      "value": null,
+      "children": {
+        "normal": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:faq/normal/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    1,
+                    -353
+                  ]
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:faq/normal/0"
+                }
+              }
+            }
+          }
+        },
+        "pressed": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/battlesimulationreplay.img/main/button:help/pressed/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    1,
+                    -353
+                  ]
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/battlesimulationreplay.img/main/button:help/pressed/0"
+                }
+              }
+            }
+          }
+        },
+        "disabled": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/battlesimulationreplay.img/main/button:help/disabled/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    1,
+                    -353
+                  ]
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/battlesimulationreplay.img/main/button:help/disabled/0"
+                }
+              }
+            }
+          }
+        },
+        "mouseOver": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/battlesimulationreplay.img/main/button:help/mouseOver/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    1,
+                    -353
+                  ]
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/battlesimulationreplay.img/main/button:help/mouseOver/0"
+                }
+              }
+            }
+          }
+        },
+        "id": {
+          "type": "Int",
+          "value": 1000
+        }
+      }
+    },
+    "button:regist": {
+      "type": "SubProperty",
+      "value": null,
+      "children": {
+        "normal": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:regist/normal/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -272,
+                    -18
+                  ]
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:regist/normal/0"
+                }
+              }
+            }
+          }
+        },
+        "pressed": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:regist/pressed/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -272,
+                    -18
+                  ]
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:regist/pressed/0"
+                }
+              }
+            }
+          }
+        },
+        "disabled": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:regist/disabled/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -272,
+                    -18
+                  ]
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:regist/disabled/0"
+                }
+              }
+            }
+          }
+        },
+        "mouseOver": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:regist/mouseOver/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -272,
+                    -18
+                  ]
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:regist/mouseOver/0"
+                }
+              }
+            }
+          }
+        },
+        "id": {
+          "type": "Int",
+          "value": 1001
+        }
+      }
+    },
+    "button:gather": {
+      "type": "SubProperty",
+      "value": null,
+      "children": {
+        "normal": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:gather/normal/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -242,
+                    -318
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 3
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:gather/normal/0"
+                }
+              }
+            }
+          }
+        },
+        "pressed": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:gather/pressed/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -242,
+                    -318
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 3
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:gather/pressed/0"
+                }
+              }
+            }
+          }
+        },
+        "disabled": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:gather/disabled/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -242,
+                    -318
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 3
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:gather/disabled/0"
+                }
+              }
+            }
+          }
+        },
+        "mouseOver": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "0": {
+              "type": "Canvas",
+              "size": [
+                1,
+                1
+              ],
+              "format": 1,
+              "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:gather/mouseOver/0",
+              "link_resolved": true,
+              "children": {
+                "origin": {
+                  "type": "Vector",
+                  "value": [
+                    -242,
+                    -318
+                  ]
+                },
+                "z": {
+                  "type": "Int",
+                  "value": 3
+                },
+                "_outlink": {
+                  "type": "String",
+                  "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/button:gather/mouseOver/0"
+                }
+              }
+            }
+          }
+        },
+        "id": {
+          "type": "Int",
+          "value": 1002
+        }
+      }
+    },
+    "vector:slotStart": {
+      "type": "Vector",
+      "value": [
+        10,
+        83
+      ]
+    },
+    "vector:slotActivated": {
+      "type": "Vector",
+      "value": [
+        25,
+        58
+      ]
+    },
+    "vector:slotCount_lt": {
+      "type": "Vector",
+      "value": [
+        33,
+        321
+      ]
+    },
+    "vector:slotCount_rb": {
+      "type": "Vector",
+      "value": [
+        122,
+        340
+      ]
+    },
+    "vector:slotCount": {
+      "type": "Vector",
+      "value": [
+        69,
+        321
+      ]
+    },
+    "vector:slotCount2": {
+      "type": "Vector",
+      "value": [
+        84,
+        321
+      ]
+    },
+    "vector:skinName": {
+      "type": "Vector",
+      "value": [
+        199,
+        48
+      ]
+    },
+    "vector:iconPos": {
+      "type": "Vector",
+      "value": [
+        5,
+        6
+      ]
+    },
+    "slotGap": {
+      "type": "Int",
+      "value": 46
+    },
+    "search": {
+      "type": "SubProperty",
+      "value": null,
+      "children": {
+        "layer:base": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Quest.img/Main/questList/search/layer:base",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                -127,
+                -353
+              ]
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Quest.img/Main/questList/search/layer:base"
+            }
+          }
+        },
+        "layer:default": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/search/layer:default",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                -141,
+                -358
+              ]
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/UIEquip.img/Deco/DamageSkinTab/search/layer:default"
+            }
+          }
+        },
+        "button:cancel": {
+          "type": "SubProperty",
+          "value": null,
+          "children": {
+            "normal": {
+              "type": "SubProperty",
+              "value": null,
+              "children": {
+                "0": {
+                  "type": "Canvas",
+                  "size": [
+                    1,
+                    1
+                  ],
+                  "format": 1,
+                  "_outlink": "UI/_Canvas/battlesimulationreplay.img/main/search/button:cancel/normal/0",
+                  "link_resolved": true,
+                  "children": {
+                    "origin": {
+                      "type": "Vector",
+                      "value": [
+                        -316,
+                        -358
+                      ]
+                    },
+                    "_outlink": {
+                      "type": "String",
+                      "value": "UI/_Canvas/battlesimulationreplay.img/main/search/button:cancel/normal/0"
+                    }
+                  }
+                }
+              }
+            },
+            "mouseOver": {
+              "type": "SubProperty",
+              "value": null,
+              "children": {
+                "0": {
+                  "type": "Canvas",
+                  "size": [
+                    1,
+                    1
+                  ],
+                  "format": 1,
+                  "_outlink": "UI/_Canvas/battlesimulationreplay.img/main/search/button:cancel/mouseOver/0",
+                  "link_resolved": true,
+                  "children": {
+                    "origin": {
+                      "type": "Vector",
+                      "value": [
+                        -316,
+                        -358
+                      ]
+                    },
+                    "_outlink": {
+                      "type": "String",
+                      "value": "UI/_Canvas/battlesimulationreplay.img/main/search/button:cancel/mouseOver/0"
+                    }
+                  }
+                }
+              }
+            },
+            "pressed": {
+              "type": "SubProperty",
+              "value": null,
+              "children": {
+                "0": {
+                  "type": "Canvas",
+                  "size": [
+                    1,
+                    1
+                  ],
+                  "format": 1,
+                  "_outlink": "UI/_Canvas/battlesimulationreplay.img/main/search/button:cancel/pressed/0",
+                  "link_resolved": true,
+                  "children": {
+                    "origin": {
+                      "type": "Vector",
+                      "value": [
+                        -316,
+                        -358
+                      ]
+                    },
+                    "_outlink": {
+                      "type": "String",
+                      "value": "UI/_Canvas/battlesimulationreplay.img/main/search/button:cancel/pressed/0"
+                    }
+                  }
+                }
+              }
+            },
+            "disabled": {
+              "type": "SubProperty",
+              "value": null,
+              "children": {
+                "0": {
+                  "type": "Canvas",
+                  "size": [
+                    1,
+                    1
+                  ],
+                  "format": 1,
+                  "_outlink": "UI/_Canvas/battlesimulationreplay.img/main/search/button:cancel/disabled/0",
+                  "link_resolved": true,
+                  "children": {
+                    "origin": {
+                      "type": "Vector",
+                      "value": [
+                        -316,
+                        -358
+                      ]
+                    },
+                    "_outlink": {
+                      "type": "String",
+                      "value": "UI/_Canvas/battlesimulationreplay.img/main/search/button:cancel/disabled/0"
+                    }
+                  }
+                }
+              }
+            },
+            "id": {
+              "type": "Int",
+              "value": 2000
+            }
+          }
+        },
+        "edit:search": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Quest.img/Main/questList/search/edit:search",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                -141,
+                -358
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 1
+            },
+            "id": {
+              "type": "Int",
+              "value": 1030
+            },
+            "maxlen": {
+              "type": "Int",
+              "value": 26
+            },
+            "font": {
+              "type": "String",
+              "value": "MD모리스9"
+            },
+            "color": {
+              "type": "String",
+              "value": "ffbed0d3"
+            },
+            "height": {
+              "type": "Int",
+              "value": 12
+            },
+            "notifyEditChanged": {
+              "type": "Int",
+              "value": 1
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Quest.img/Main/questList/search/edit:search"
+            }
+          }
+        }
+      }
+    },
+    "vector:windowLT": {
+      "type": "Vector",
+      "value": [
+        12,
+        61
+      ]
+    },
+    "vector:windowRB": {
+      "type": "Vector",
+      "value": [
+        366,
+        444
+      ]
+    },
+    "scroll:list": {
+      "type": "SubProperty",
+      "value": null,
+      "children": {
+        "length": {
+          "type": "Int",
+          "value": 230
+        },
+        "wheelRange": {
+          "type": "Int",
+          "value": 240
+        },
+        "id": {
+          "type": "Int",
+          "value": 20000
+        },
+        "path": {
+          "type": "String",
+          "value": "UI/Basic.img/VScr22"
+        },
+        "lt": {
+          "type": "Vector",
+          "value": [
+            331,
+            82
+          ]
+        }
+      }
+    },
+    "strFormatWidth": {
+      "type": "Int",
+      "value": 225
+    }
+  }
+}

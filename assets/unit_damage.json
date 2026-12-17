@@ -1,0 +1,102 @@
+{
+  "id": "unit-damage-skin-experiment-v1",
+  "scope": "unit_damage_skin_lab.html and index.html for unit damage skins listed in UIDamageSkinTab/assets/DSSet.json",
+  "status": "experimental",
+  "additionalUnitEtcds": [
+    "215",
+    "1559",
+    "231",
+    "257",
+    "285",
+    "186",
+    "211",
+    "322",
+    "323",
+    "349"
+  ],
+  "unitSpriteAssetVersion": 2,
+  "sourceImageObservation": {
+    "sampleDisplay": "172.2M",
+    "visuals": [
+      "The unit suffix sits immediately after the compact number.",
+      "Several hit rows remain visible and stack upward.",
+      "The suffix uses the selected damage skin art rather than plain UI text."
+    ]
+  },
+  "formatting": {
+    "applyCriticalMultiplierBeforeUnitFormatting": true,
+    "atlasFallbacks": {
+      "NoRed1": "NoRed0",
+      "NoCri1": "NoCri0"
+    },
+    "decimalSprite": {
+      "normalFrame": "assets/208/effect/NoCustom/NoRed0/0.png",
+      "criticalFrame": "assets/208/effect/NoCustom/NoRed0/0.png"
+    },
+    "units": [
+      {
+        "minimumValue": 1000,
+        "divisor": 1000,
+        "suffix": "K",
+        "normalFrame": "assets/208/effect/NoCustom/NoRed0/1.png",
+        "normalFallbackFrame": "assets/208/effect/NoCustom/NoRed1/1.png",
+        "criticalFrame": "assets/208/effect/NoCustom/NoCri0/1.png",
+        "criticalFallbackFrame": "assets/208/effect/NoCustom/NoCri1/1.png"
+      },
+      {
+        "minimumValue": 1000000,
+        "divisor": 1000000,
+        "suffix": "M",
+        "normalFrame": "assets/208/effect/NoCustom/NoRed0/2.png",
+        "normalFallbackFrame": "assets/208/effect/NoCustom/NoRed1/2.png",
+        "criticalFrame": "assets/208/effect/NoCustom/NoCri0/2.png",
+        "criticalFallbackFrame": "assets/208/effect/NoCustom/NoCri1/2.png"
+      },
+      {
+        "minimumValue": 1000000000,
+        "divisor": 1000000000,
+        "suffix": "B",
+        "normalFrame": "assets/208/effect/NoCustom/NoRed0/3.png",
+        "normalFallbackFrame": "assets/208/effect/NoCustom/NoRed1/3.png",
+        "criticalFrame": "assets/208/effect/NoCustom/NoCri0/3.png",
+        "criticalFallbackFrame": "assets/208/effect/NoCustom/NoCri1/3.png"
+      }
+    ],
+    "fractionDigits": 1,
+    "rounding": "nearest",
+    "trimTrailingFractionZero": true,
+    "belowFirstUnit": "render-full-integer",
+    "aboveLastUnit": "render-full-integer"
+  },
+  "unitSpriteAnimations": {
+    "enabled": true,
+    "frameDurationMs": 100,
+    "animatedParts": [
+      "decimal",
+      "K",
+      "M",
+      "B"
+    ]
+  },
+  "layout": {
+    "suffixPosition": "append-after-number",
+    "suffixBaseline": "align-to-digit-baseline",
+    "suffixGapPx": 2,
+    "fractionalDigitOffsetPx": 14,
+    "decimalPointOffsetPx": -5,
+    "suffixOffsetPx": -16,
+    "centerCompositeIncludingSuffix": true,
+    "hitStacking": "keep-current-simulator-layout",
+    "rowOpacity": "keep-current-simulator-opacity"
+  },
+  "spriteFrameInterpretation": {
+    "assetFolder": "assets/208/effect/NoCustom",
+    "frame0": "decimal separator sprite from NoRed0/0.png",
+    "frame1": "K",
+    "frame2": "M",
+    "frame3": "B",
+    "renderNoCustomFramesAsAnimation": false,
+    "unitSuffixAndDecimalAnimations": "enabled only for nested frame sequences at 100 ms per frame",
+    "renderSelectedUnitSpriteAsStaticFrame": false
+  }
+}

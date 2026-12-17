@@ -1,0 +1,288 @@
+{
+  "type": "SubProperty",
+  "value": null,
+  "children": {
+    "enabled": {
+      "type": "SubProperty",
+      "value": null,
+      "children": {
+        "prev0": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/prev0",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/prev0"
+            }
+          }
+        },
+        "prev1": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/prev0",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/prev0"
+            }
+          }
+        },
+        "next0": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/next0",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/next0"
+            }
+          }
+        },
+        "next1": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/next0",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/next0"
+            }
+          }
+        },
+        "base": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/base",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/base"
+            }
+          }
+        },
+        "thumb0": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/thumb0",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/thumb0"
+            }
+          }
+        },
+        "thumb1": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/thumb0",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/thumb0"
+            }
+          }
+        }
+      }
+    },
+    "disabled": {
+      "type": "SubProperty",
+      "value": null,
+      "children": {
+        "prev": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/prev0",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/prev0"
+            }
+          }
+        },
+        "next": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/next0",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/next0"
+            }
+          }
+        },
+        "base": {
+          "type": "Canvas",
+          "size": [
+            1,
+            1
+          ],
+          "format": 1,
+          "_outlink": "UI/_Canvas/Basic.img/HScr7/enabled/base",
+          "link_resolved": true,
+          "children": {
+            "origin": {
+              "type": "Vector",
+              "value": [
+                0,
+                0
+              ]
+            },
+            "z": {
+              "type": "Int",
+              "value": 0
+            },
+            "_outlink": {
+              "type": "String",
+              "value": "UI/_Canvas/Basic.img/HScr7/enabled/base"
+            }
+          }
+        }
+      }
+    }
+  }
+}
